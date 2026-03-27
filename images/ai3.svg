@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <rect width="200" height="140" fill="#f0fff4"/>
+  <g fill="#2f855a">
+    <rect x="30" y="30" width="40" height="40" rx="6"/>
+    <circle cx="130" cy="80" r="28"/>
+  </g>
+  <text x="12" y="132" font-size="12" fill="#2f855a">AI art 3</text>
+</svg>

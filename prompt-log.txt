@@ -1,0 +1,13 @@
+Prompt log — najważniejsze użyte prompt'y (przykładowe):
+
+1) „Stwórz mapę strony (10 podstron) dla portalu o sztucznej inteligencji. Wypisz nazwy plików .html i krótko opisz zawartość każdej podstrony.”
+
+2) „Napisz tekst na stronę główną portalu o AI — krótki wstęp, lista sekcji i instrukcja użycia strony. Zastosuj nagłówki H1-H2 oraz listę punktowaną i numerowaną.”
+
+3) „Wygeneruj prosty kod HTML dla strony 'Porównania' zawierający tabelę z 3 modelami AI i kolumnami: Model, Typ, Najlepsze do, Uwaga.”
+
+4) „Podaj 5 pomysłów na spójne grafiki AI dla galerii w stylu ilustracyjnym (opis do użycia w generatorze obrazów).”
+
+5) „Wygeneruj prosty CSS: czytelna paleta kolorów, nagłówek z menu, siatka galerii obrazów i styl tabeli.”
+
+Uwaga: grafiki w katalogu images to proste pliki SVG wygenerowane lokalnie jako zastępstwo obrazów z generatora AI.
